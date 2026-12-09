@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Khóa ngưỡng trước khi đề xuất v1: `min_net_gain = 4` (tăng ròng tối thiểu +10 pp trên 40 cặp để loại nhiễu nhỏ), `max_broken = 2` (giới hạn số bài bị làm hỏng), `max_protected_broken = 0` và `max_critical = 0` (cố định, không cho phép hồi quy bài quan trọng hoặc lỗi hệ thống), `max_token_increase_pct = 20` (tránh nhồi context quá dài), `require_significance = false` với `alpha = 0.10` (vẫn tính và báo McNemar p cùng CI 90% cho 40 cặp), `smoke_required = 3` (đủ 3/3 smoke trước khi đổi ACTIVE). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
