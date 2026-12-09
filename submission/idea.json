@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 vượt qua test công khai nhưng trượt evaluator ở cụm chunk:edge_empty (dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf) và moving_average:edge_window do thiếu kiểm tra đầu vào rỗng, kích thước/cửa sổ không dương, cửa sổ lớn hơn độ dài đầu vào và giữ phần dư cuối.",
+  "lesson": "For batching and rolling-window functions, reject empty input and nonpositive size or window, and reject a window longer than the input. Keep the final partial batch when dividing items into batches.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15,
+  "predicted_token_change_pct": 8
 }
