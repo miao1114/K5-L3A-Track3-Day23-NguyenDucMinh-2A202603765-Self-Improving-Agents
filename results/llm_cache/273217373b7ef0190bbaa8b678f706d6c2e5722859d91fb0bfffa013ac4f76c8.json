@@ -1,0 +1,7 @@
+{
+  "cache_key": "273217373b7ef0190bbaa8b678f706d6c2e5722859d91fb0bfffa013ac4f76c8",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "```python\ndef chunk_sensor_readings_0cb759c88b(items, size=32):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not items or size <= 0: raise ValueError('size')\n    return [list(items[i:i+size]) for i in range(0, len(items), size)]\n```"
+}
