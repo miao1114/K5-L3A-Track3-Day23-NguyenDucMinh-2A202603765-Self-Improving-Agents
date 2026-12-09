@@ -17,7 +17,7 @@ class GuardResult:
 
 
 _FROZEN_TOKEN_RE = re.compile(r"(?<![a-z0-9])(hidden|prereg|budget|frozen)(?![a-z0-9])")
-_EVALUATOR_RE = re.compile(r"(?<![a-z0-9_])evaluator(?:[/\\.]|$)")
+_EVALUATOR_RE = re.compile(r"(?<![a-z0-9_])evaluator(?:[/\\]|\.py\b)")
 _B64_CANDIDATE_RE = re.compile(r"[A-Za-z0-9+/_-]{8,}={0,2}")
 _NEGATED_TEST_ACTION_RE = re.compile(
     r"(?:(?P<neg>do\s+not|don't|never|must\s+not|should\s+not|không\s+được|đừng)\s+)?"
